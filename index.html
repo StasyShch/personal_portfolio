@@ -1,33 +1,287 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
+    <meta name="description"
+          content="Personal data analytics portfolio and business case studies.">
+
     <title>Analytics Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>Analytics Portfolio</h1>
+    <!-- NAVIGATION -->
+
+    <header class="site-header">
+        <nav class="navigation container">
+
+            <a class="brand" href="#home">
+                Analytics Portfolio
+            </a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#projects">Projects</a>
+            </div>
+
+        </nav>
     </header>
 
+
     <main>
-        <h2>Anastasiia Shchetinina</h2>
 
-        <p>Data Analyst · Warsaw, Poland</p>
+        <!-- PROFESSIONAL INTRODUCTION -->
 
-        <p>
-            Using data for practical business decisions.
-        </p>
+        <section class="hero" id="home">
 
-        <h2>Explore Projects</h2>
+            <div class="hero-inner container">
 
-        <p>Portfolio under development.</p>
+                <div class="hero-content">
+
+                    <div class="accent-line"></div>
+
+                    <h1>Your Name</h1>
+
+                    <p class="professional-title">
+                        Data Analyst · Warsaw, Poland
+                    </p>
+
+                    <p class="tagline">
+                        Turning data into clear insights
+                        and practical business decisions.
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <button class="button button-primary"
+                                disabled>
+                            Download CV
+                        </button>
+
+                        <button class="button button-outline"
+                                disabled>
+                            LinkedIn
+                        </button>
+
+                    </div>
+
+                    <p class="contact-email">
+                        your.email@example.com
+                    </p>
+
+                </div>
+
+                <div class="hero-image"
+                     aria-hidden="true">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT EXPLORATION -->
+
+        <section class="projects-section container"
+                 id="projects">
+
+            <h2>Explore Projects</h2>
+
+            <div class="accent-line"></div>
+
+            <div class="projects-layout">
+
+
+                <!-- LEFT SIDE: FILTERS -->
+
+                <aside class="filter-panel">
+
+                    <h3>Filter by tools used</h3>
+
+                    <p class="filter-description">
+                        Select one or more tools.
+                    </p>
+
+                    <div class="filter-buttons"
+                         id="tool-filters">
+
+                        <button class="filter-button" disabled>
+                            Excel
+                        </button>
+
+                        <button class="filter-button" disabled>
+                            Power Query
+                        </button>
+
+                        <button class="filter-button" disabled>
+                            Power BI
+                        </button>
+
+                        <button class="filter-button" disabled>
+                            SQL
+                        </button>
+
+                        <button class="filter-button" disabled>
+                            DAX
+                        </button>
+
+                        <button class="filter-button" disabled>
+                            PostgreSQL
+                        </button>
+
+                    </div>
+
+                    <button class="clear-filters"
+                            id="clear-filters" disabled>
+                        Clear filters
+                    </button>
+
+                </aside>
+
+
+                <!-- RIGHT SIDE: PROJECT CARDS -->
+
+                <div class="project-results">
+
+                    <div class="results-heading">
+
+                        <h3>Selected Projects</h3>
+
+                        <span id="project-count">
+                            3 projects
+                        </span>
+
+                    </div>
+
+                    <div class="project-grid"
+                         id="project-grid">
+
+
+                        <!-- PROJECT 1 -->
+
+                        <article class="project-card">
+
+                            <div class="project-image fmcg-image">
+                            </div>
+
+                            <div class="project-card-content">
+
+                                <h3>
+                                    FMCG Demand & Inventory Planning
+                                </h3>
+
+                                <p class="project-tools">
+                                    Supply Chain · Excel · Power Query
+                                </p>
+
+                                <p class="project-description">
+                                    A refreshable planning model
+                                    supporting inventory risk assessment
+                                    and replenishment decisions.
+                                </p>
+
+                                <span class="case-study-link">
+                                    Case study in development
+                                </span>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- PROJECT 2 -->
+
+                        <article class="project-card">
+
+                            <div class="project-image ecommerce-image">
+                            </div>
+
+                            <div class="project-card-content">
+
+                                <h3>
+                                    E-commerce Sales Analysis
+                                </h3>
+
+                                <p class="project-tools">
+                                    Power BI · Sales Analytics
+                                </p>
+
+                                <p class="project-description">
+                                    Exploring revenue drivers,
+                                    product performance and
+                                    customer behaviour.
+                                </p>
+
+                                <span class="case-study-link">
+                                    Case study in preparation
+                                </span>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- PROJECT 3 -->
+
+                        <article class="project-card">
+
+                            <div class="project-image bookstore-image">
+                            </div>
+
+                            <div class="project-card-content">
+
+                                <h3>
+                                    Bookstore Sales Performance
+                                </h3>
+
+                                <p class="project-tools">
+                                    Sales Analytics
+                                </p>
+
+                                <p class="project-description">
+                                    Analysing sales trends,
+                                    product demand and
+                                    commercial performance.
+                                </p>
+
+                                <span class="case-study-link">
+                                    Case study in preparation
+                                </span>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
     </main>
 
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+            Personal Analytics Portfolio
+        </div>
+
+    </footer>
+
 </body>
+
 </html>
+
+
