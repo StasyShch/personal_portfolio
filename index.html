@@ -4,6 +4,7 @@
 
 <head>
     <meta charset="UTF-8">
+
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
@@ -17,9 +18,12 @@
 
 <body>
 
-    <!-- NAVIGATION -->
+    <!-- =====================================
+         1. NAVIGATION
+         ===================================== -->
 
     <header class="site-header">
+
         <nav class="navigation container">
 
             <a class="brand" href="#home">
@@ -27,17 +31,23 @@
             </a>
 
             <div class="nav-links">
+
                 <a href="#home">Home</a>
+
                 <a href="#projects">Projects</a>
+
             </div>
 
         </nav>
+
     </header>
 
 
     <main>
 
-        <!-- PROFESSIONAL INTRODUCTION -->
+        <!-- =====================================
+             2. PROFESSIONAL INTRODUCTION
+             ===================================== -->
 
         <section class="hero" id="home">
 
@@ -87,7 +97,9 @@
         </section>
 
 
-        <!-- PROJECT EXPLORATION -->
+        <!-- =====================================
+             3. EXPLORE PROJECTS
+             ===================================== -->
 
         <section class="projects-section container"
                  id="projects">
@@ -99,7 +111,7 @@
             <div class="projects-layout">
 
 
-                <!-- LEFT SIDE: FILTERS -->
+                <!-- LEFT SIDE: FILTER PANEL -->
 
                 <aside class="filter-panel">
 
@@ -109,44 +121,23 @@
                         Select one or more tools.
                     </p>
 
+                    <!-- Filter buttons are generated
+                         automatically by script.js -->
+
                     <div class="filter-buttons"
                          id="tool-filters">
-
-                        <button class="filter-button" disabled>
-                            Excel
-                        </button>
-
-                        <button class="filter-button" disabled>
-                            Power Query
-                        </button>
-
-                        <button class="filter-button" disabled>
-                            Power BI
-                        </button>
-
-                        <button class="filter-button" disabled>
-                            SQL
-                        </button>
-
-                        <button class="filter-button" disabled>
-                            DAX
-                        </button>
-
-                        <button class="filter-button" disabled>
-                            PostgreSQL
-                        </button>
-
                     </div>
 
                     <button class="clear-filters"
-                            id="clear-filters" disabled>
+                            id="clear-filters"
+                            disabled>
                         Clear filters
                     </button>
 
                 </aside>
 
 
-                <!-- RIGHT SIDE: PROJECT CARDS -->
+                <!-- RIGHT SIDE: PROJECT RESULTS -->
 
                 <div class="project-results">
 
@@ -154,112 +145,28 @@
 
                         <h3>Selected Projects</h3>
 
-                        <span id="project-count">
-                            3 projects
+                        <!-- Automatically calculated
+                             project counter -->
+
+                        <span id="project-count"
+                              aria-live="polite">
                         </span>
 
                     </div>
 
+
+                    <!-- Project cards are generated
+                         automatically by script.js
+                         using projects.json -->
+
                     <div class="project-grid"
                          id="project-grid">
-
-
-                        <!-- PROJECT 1 -->
-
-                        <article class="project-card">
-
-                            <div class="project-image fmcg-image">
-                            </div>
-
-                            <div class="project-card-content">
-
-                                <h3>
-                                    FMCG Demand & Inventory Planning
-                                </h3>
-
-                                <p class="project-tools">
-                                    Supply Chain · Excel · Power Query
-                                </p>
-
-                                <p class="project-description">
-                                    A refreshable planning model
-                                    supporting inventory risk assessment
-                                    and replenishment decisions.
-                                </p>
-
-                                <span class="case-study-link">
-                                    Case study in development
-                                </span>
-
-                            </div>
-
-                        </article>
-
-
-                        <!-- PROJECT 2 -->
-
-                        <article class="project-card">
-
-                            <div class="project-image ecommerce-image">
-                            </div>
-
-                            <div class="project-card-content">
-
-                                <h3>
-                                    E-commerce Sales Analysis
-                                </h3>
-
-                                <p class="project-tools">
-                                    Power BI · Sales Analytics
-                                </p>
-
-                                <p class="project-description">
-                                    Exploring revenue drivers,
-                                    product performance and
-                                    customer behaviour.
-                                </p>
-
-                                <span class="case-study-link">
-                                    Case study in preparation
-                                </span>
-
-                            </div>
-
-                        </article>
-
-
-                        <!-- PROJECT 3 -->
-
-                        <article class="project-card">
-
-                            <div class="project-image bookstore-image">
-                            </div>
-
-                            <div class="project-card-content">
-
-                                <h3>
-                                    Bookstore Sales Performance
-                                </h3>
-
-                                <p class="project-tools">
-                                    Sales Analytics
-                                </p>
-
-                                <p class="project-description">
-                                    Analysing sales trends,
-                                    product demand and
-                                    commercial performance.
-                                </p>
-
-                                <span class="case-study-link">
-                                    Case study in preparation
-                                </span>
-
-                            </div>
-
-                        </article>
-
                     </div>
+
+                    <noscript>
+                        Please enable JavaScript
+                        to explore the projects.
+                    </noscript>
 
                 </div>
 
@@ -270,7 +177,9 @@
     </main>
 
 
-    <!-- FOOTER -->
+    <!-- =====================================
+         4. FOOTER
+         ===================================== -->
 
     <footer class="site-footer">
 
@@ -279,9 +188,18 @@
         </div>
 
     </footer>
+
+
+    <!-- =====================================
+         5. JAVASCRIPT CONNECTION
+         ===================================== -->
+
     <script src="script.js"></script>
+
 </body>
 
 </html>
+
+
 
 
