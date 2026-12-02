@@ -1,0 +1,479 @@
+
+/* =====================================
+   1. GLOBAL DESIGN VARIABLES
+   ===================================== */
+
+:root {
+    --primary: #087f5b;
+    --primary-dark: #056345;
+    --navy: #101b2d;
+    --text: #344054;
+    --muted: #667085;
+    --background: #ffffff;
+    --surface: #edf6f3;
+    --border: #dce5e8;
+    --radius: 12px;
+}
+
+
+/* =====================================
+   2. GLOBAL SETTINGS
+   ===================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--navy);
+    background: var(--background);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: 92%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+/* =====================================
+   3. NAVIGATION
+   ===================================== */
+
+.site-header {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 74px;
+}
+
+.brand {
+    font-size: 26px;
+    font-weight: 750;
+}
+
+.nav-links {
+    display: flex;
+    gap: 42px;
+}
+
+.nav-links a {
+    font-weight: 600;
+    padding: 22px 4px;
+    border-bottom: 3px solid transparent;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+    border-bottom-color: var(--primary);
+}
+
+
+/* =====================================
+   4. HERO SECTION
+   ===================================== */
+
+.hero {
+    background: #f5f8f8;
+}
+
+.hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    min-height: 420px;
+}
+
+.hero-content {
+    padding: 60px 0;
+}
+
+.accent-line {
+    width: 65px;
+    height: 5px;
+    border-radius: 3px;
+    background: var(--primary);
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 4vw, 58px);
+    line-height: 1.15;
+    margin: 0 0 12px;
+    letter-spacing: -1.5px;
+}
+
+.professional-title {
+    font-size: 23px;
+    color: var(--text);
+    margin: 0 0 20px;
+}
+
+.tagline {
+    font-size: 19px;
+    font-style: italic;
+    max-width: 620px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.button {
+    padding: 14px 28px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.button-primary {
+    background: var(--primary);
+    color: white;
+    border: 1px solid var(--primary);
+}
+
+.button-outline {
+    background: white;
+    color: var(--navy);
+    border: 1px solid var(--navy);
+}
+
+.button:disabled {
+    cursor: default;
+}
+
+.contact-email {
+    margin-top: 22px;
+    color: var(--text);
+    font-size: 16px;
+}
+
+.hero-image {
+    width: 100%;
+    min-height: 340px;
+    border-radius: 16px;
+    background: linear-gradient(
+        135deg,
+        #dceee7,
+        #b5d6cd
+    );
+}
+
+
+/* =====================================
+   5. EXPLORE PROJECTS SECTION
+   ===================================== */
+
+.projects-section {
+    padding-top: 42px;
+    padding-bottom: 70px;
+}
+
+.projects-section h2 {
+    font-size: 36px;
+    letter-spacing: -0.8px;
+    margin: 0 0 12px;
+}
+
+.projects-layout {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 28px;
+    align-items: start;
+    margin-top: 28px;
+}
+
+
+/* =====================================
+   6. FILTER PANEL
+   ===================================== */
+
+.filter-panel {
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 24px;
+}
+
+.filter-panel h3 {
+    font-size: 19px;
+    margin: 0 0 8px;
+}
+
+.filter-description {
+    font-size: 14px;
+    color: var(--muted);
+    margin: 0 0 22px;
+}
+
+.filter-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.filter-button {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    min-height: 48px;
+    padding: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--navy);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.filter-button:hover:not(:disabled) {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.filter-button.active {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary);
+}
+
+.clear-filters {
+    background: none;
+    border: none;
+    color: var(--primary);
+    padding: 15px 0 0;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   7. PROJECT RESULTS
+   ===================================== */
+
+.results-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.results-heading h3 {
+    font-size: 25px;
+    margin: 0;
+}
+
+#project-count {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(
+        3, minmax(0, 1fr)
+    );
+    gap: 18px;
+}
+
+
+/* =====================================
+   8. INDIVIDUAL PROJECT CARDS
+   ===================================== */
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px
+        rgba(16, 27, 45, 0.08);
+}
+
+.project-image {
+    height: 145px;
+    background-size: cover;
+    background-position: center;
+}
+
+.fmcg-image {
+    background-color: #b7d5c9;
+}
+
+.ecommerce-image {
+    background-color: #b9cddd;
+}
+
+.bookstore-image {
+    background-color: #ded4c5;
+}
+
+.project-card-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.project-card h3 {
+    font-size: 19px;
+    line-height: 1.3;
+    margin: 0 0 8px;
+}
+
+.project-tools {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    margin: 0 0 16px;
+}
+
+.project-description {
+    font-size: 14px;
+    color: var(--text);
+    margin: 0 0 20px;
+}
+
+.case-study-link {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+
+/* =====================================
+   9. FOOTER
+   ===================================== */
+
+.site-footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    padding: 25px 0;
+}
+
+
+/* =====================================
+   10. RESPONSIVE DESIGN
+   ===================================== */
+
+@media (max-width: 1150px) {
+
+    .project-grid {
+        grid-template-columns: repeat(
+            2, minmax(0, 1fr)
+        );
+    }
+
+    .projects-layout {
+        grid-template-columns: 230px minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+
+    .hero-inner {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .hero-content {
+        padding: 40px 0 25px;
+    }
+
+    .hero-image {
+        min-height: 240px;
+        margin-bottom: 25px;
+    }
+
+    .projects-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .filter-buttons {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .brand {
+        font-size: 21px;
+    }
+
+    .nav-links {
+        gap: 18px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .professional-title {
+        font-size: 19px;
+    }
+
+    .tagline {
+        font-size: 16px;
+    }
+
+    .projects-section h2 {
+        font-size: 30px;
+    }
+
+    .filter-buttons {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .brand {
+        font-size: 17px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .results-heading h3 {
+        font-size: 21px;
+    }
+}
