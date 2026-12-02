@@ -1,0 +1,44 @@
+
+[
+    {
+        "id": "fmcg-planning",
+        "title": "FMCG Demand & Inventory Planning",
+        "domain": "Supply Chain",
+        "tools": [
+            "Excel",
+            "Power Query"
+        ],
+        "description": "A refreshable planning model supporting demand planning, inventory risk assessment and replenishment decisions.",
+        "imageClass": "fmcg-image",
+        "url": "projects/fmcg-planning.html",
+        "status": "in-development"
+    },
+    {
+        "id": "ecommerce",
+        "title": "E-commerce Sales Analysis",
+        "domain": "Sales Analytics",
+        "tools": [
+            "Power BI",
+            "Power Query",
+            "DAX"
+        ],
+        "description": "An analytical report exploring revenue drivers, sales trends, product performance and customer behaviour to support commercial decisions.",
+        "imageClass": "ecommerce-image",
+        "url": "projects/ecommerce.html",
+        "status": "in-development"
+    },
+    {
+        "id": "marketing-campaign",
+        "title": "Marketing Campaign Performance Analysis",
+        "domain": "Marketing Analytics",
+        "tools": [
+            "Power BI",
+            "Power Query",
+            "DAX"
+        ],
+        "description": "A marketing performance report designed to evaluate campaign effectiveness, identify performance drivers and support marketing decision-making.",
+        "imageClass": "marketing-image",
+        "url": "projects/marketing-campaign.html",
+        "status": "in-development"
+    }
+]
