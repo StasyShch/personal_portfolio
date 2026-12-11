@@ -477,3 +477,120 @@ button {
         font-size: 21px;
     }
 }
+
+/* =====================================
+   11. PROJECT SCREENSHOTS
+   ===================================== */
+
+.project-image-link {
+    display: block;
+    overflow: hidden;
+    background: #edf6f3;
+}
+
+.project-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: contain;
+    background: #edf6f3;
+}
+
+.case-study-link:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   12. PROJECT DETAIL PAGE
+   ===================================== */
+
+.project-detail {
+    max-width: 1100px;
+    padding-top: 40px;
+    padding-bottom: 70px;
+    min-height: 80vh;
+}
+
+.back-link {
+    display: inline-block;
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.project-detail h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    line-height: 1.2;
+    margin: 0 0 12px;
+}
+
+.detail-tools {
+    color: var(--primary);
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.detail-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin: 25px 0 35px;
+    cursor: zoom-in;
+}
+
+.project-detail h2 {
+    font-size: 24px;
+    margin: 25px 0 12px;
+}
+
+.detail-description {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text);
+}
+
+.detail-skills {
+    padding-left: 22px;
+    color: var(--text);
+}
+
+.detail-skills li {
+    margin-bottom: 8px;
+}
+
+.project-status {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =====================================
+   13. MOBILE PROJECT DETAILS
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    .project-detail {
+        padding-top: 25px;
+        padding-bottom: 40px;
+    }
+
+    .project-detail h2 {
+        font-size: 21px;
+    }
+
+    .detail-description,
+    .detail-skills {
+        font-size: 15px;
+    }
+}
