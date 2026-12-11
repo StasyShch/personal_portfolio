@@ -174,42 +174,68 @@ function createProjectCard(project) {
     const card = document.createElement("article");
     card.className = "project-card";
 
-    const image = document.createElement("div");
-    image.className =
-        "project-image " + project.imageClass;
+    const projectUrl =
+        "project.html?id=" + encodeURIComponent(project.id);
+
+
+    // ---------------------------------
+    // CLICKABLE DASHBOARD SCREENSHOT
+    // ---------------------------------
+
+    const imageLink = document.createElement("a");
+
+    imageLink.href = projectUrl;
+    imageLink.className = "project-image-link";
+
+    const image = document.createElement("img");
+
+    image.className = "project-image";
+    image.src = project.image;
+    image.alt = project.title + " dashboard preview";
+    image.loading = "lazy";
+
+    imageLink.appendChild(image);
+
+
+    // ---------------------------------
+    // PROJECT INFORMATION
+    // ---------------------------------
 
     const content = document.createElement("div");
+
     content.className = "project-card-content";
 
     const title = document.createElement("h3");
+
     title.textContent = project.title;
 
     const tools = document.createElement("p");
+
     tools.className = "project-tools";
 
     tools.textContent =
         [project.domain, ...project.tools].join(" · ");
 
     const description = document.createElement("p");
+
     description.className = "project-description";
     description.textContent = project.description;
 
-    let link;
 
-    if (project.status === "published") {
+    // ---------------------------------
+    // VIEW PROJECT LINK
+    // ---------------------------------
 
-        link = document.createElement("a");
-        link.href = project.url;
-        link.textContent = "Read case study →";
+    const link = document.createElement("a");
 
-    } else {
-
-        link = document.createElement("span");
-        link.textContent = "Case study in preparation";
-
-    }
-
+    link.href = projectUrl;
+    link.textContent = "View project →";
     link.className = "case-study-link";
+
+
+    // ---------------------------------
+    // ASSEMBLE PROJECT CARD
+    // ---------------------------------
 
     content.append(
         title,
@@ -218,7 +244,10 @@ function createProjectCard(project) {
         link
     );
 
-    card.append(image, content);
+    card.append(
+        imageLink,
+        content
+    );
 
     return card;
 }
