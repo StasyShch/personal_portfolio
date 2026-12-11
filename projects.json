@@ -1,46 +1,68 @@
 
+
 [
     {
         "id": "fmcg-planning",
-        "title": "FMCG Demand & Inventory Planning",
-        "domain": "Supply Chain",
+        "title": "Replenishment Exception Management",
+        "domain": "Supply Chain Analytics",
         "tools": [
             "Excel",
-            "Power Query"
+            "Power Query",
+            "Power BI",
+            "DAX"
         ],
-        "description": "A refreshable planning model supporting demand planning, inventory risk assessment and replenishment decisions.",
-        "imageClass": "fmcg-image",
-        "url": "projects/fmcg-planning.html",
+        "description": "Supporting daily replenishment decisions to reduce stock shortages and excess inventory across 120 SKUs.",
+        "about": "A planning solution designed to support daily decisions about planned and confirmed deliveries. The model integrates demand forecasts, inventory and delivery data to identify operational exceptions and support replenishment adjustments over a four-week planning horizon.",
+        "image": "images/replenishment.png",
+        "skills": [
+            "Demand planning and inventory management",
+            "Replenishment and exception management",
+            "Data integration, transformation and validation",
+            "Projected inventory balance calculations",
+            "Data modelling and table relationships",
+            "Interactive Power BI reports and custom tooltips",
+            "Business KPIs and DAX measures"
+        ],
         "status": "in-development"
     },
     {
-        "id": "ecommerce",
-        "title": "E-commerce Sales Analysis",
+        "id": "coffee-shop",
+        "title": "Coffee Shop Sales Analysis",
         "domain": "Sales Analytics",
         "tools": [
-            "Power BI",
-            "Power Query",
-            "DAX"
+            "Excel"
         ],
-        "description": "An analytical report exploring revenue drivers, sales trends, product performance and customer behaviour to support commercial decisions.",
-        "imageClass": "ecommerce-image",
-        "url": "projects/ecommerce.html",
-        "status": "in-development"
+        "description": "Interactive sales analysis covering over 149,000 transactions across multiple coffee shop locations.",
+        "about": "An interactive Excel report designed to identify sales trends, compare store performance and understand customer purchasing patterns by month, day of the week and hour.",
+        "image": "images/coffee-shop.png",
+        "skills": [
+            "Working with large datasets in Excel",
+            "Pivot tables and pivot charts",
+            "Interactive slicers and filters",
+            "Sales trend analysis",
+            "Revenue and transaction analysis",
+            "Business reporting and data visualization"
+        ],
+        "status": "published"
     },
     {
-        "id": "marketing-campaign",
-        "title": "Marketing Campaign Performance Analysis",
-        "domain": "Marketing Analytics",
+        "id": "customer-behaviour",
+        "title": "Customer Behaviour Analysis",
+        "domain": "Customer Analytics",
         "tools": [
-            "Power BI",
-            "Power Query",
-            "DAX"
+            "Power BI"
         ],
-        "description": "A marketing performance report designed to evaluate campaign effectiveness, identify performance drivers and support marketing decision-making.",
-        "imageClass": "marketing-image",
-        "url": "projects/marketing-campaign.html",
-        "status": "in-development"
+        "description": "Interactive analysis of customer behaviour, product categories and revenue patterns.",
+        "about": "A Power BI report designed to explore customer purchasing behaviour, sales performance across product categories and age groups, subscription status and average purchase value.",
+        "image": "images/customer-behaviour.png",
+        "skills": [
+            "Interactive Power BI report development",
+            "Customer segmentation",
+            "Revenue and sales performance analysis",
+            "Business KPI visualization",
+            "Interactive filters and slicers",
+            "Presenting analytical results"
+        ],
+        "status": "published"
     }
 ]
-
-
