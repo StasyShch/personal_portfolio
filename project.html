@@ -10,7 +10,7 @@
 
     <title>Project | Analytics Portfolio</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=analytics1">
 </head>
 
 <body>
@@ -37,7 +37,7 @@
 
     <main class="project-detail container">
 
-        <a class="back-link" href="index.html#projects">
+        <a class="back-link" data-analytics-event="back_to_projects" href="index.html#projects">
             ← Back to projects
         </a>
 
@@ -53,11 +53,17 @@
 
         <div class="container">
             Personal Analytics Portfolio
+            <div class="privacy-footer-links">
+                <a href="privacy.html">Privacy policy</a>
+                <button type="button" class="privacy-settings" data-privacy-settings>Privacy settings</button>
+            </div>
         </div>
 
     </footer>
 
-    <script src="project.js"></script>
+    <script src="project.js?v=analytics1"></script>
+
+    <script defer src="analytics.js?v=1"></script>
 
 </body>
 

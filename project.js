@@ -73,6 +73,7 @@ async function loadProject() {
         const imageLink = document.createElement("a");
 
         imageLink.href = project.image;
+        imageLink.dataset.analyticsEvent = "expand_image_" + project.id;
 
         imageLink.target = "_blank";
 

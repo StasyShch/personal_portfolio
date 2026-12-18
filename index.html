@@ -13,7 +13,7 @@
 
     <title>Analytics Portfolio</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=analytics1">
 </head>
 
 <body>
@@ -71,6 +71,7 @@
 
                             <a class="button button-primary"
                            href="CV.pdf"
+                           data-analytics-event="download_cv"
                            download>
                             Download CV
                         </a>
@@ -79,6 +80,7 @@
                         <!-- LINKEDIN PROFILE -->
 
                         <a class="button button-outline"
+                           data-analytics-event="linkedin_click"
                            href="https://www.linkedin.com/in/anastasiia-shchetinina-b51a00307/"
                            target="_blank"
                            rel="noopener noreferrer">
@@ -135,6 +137,7 @@
 
                     <button class="clear-filters"
                             id="clear-filters"
+                            data-analytics-event="clear_filters"
                             disabled>
                         Clear filters
                     </button>
@@ -190,6 +193,10 @@
 
         <div class="container">
             Personal Analytics Portfolio
+            <div class="privacy-footer-links">
+                <a href="privacy.html">Privacy policy</a>
+                <button type="button" class="privacy-settings" data-privacy-settings>Privacy settings</button>
+            </div>
         </div>
 
     </footer>
@@ -199,7 +206,9 @@
          5. JAVASCRIPT CONNECTION
          ===================================== -->
 
-    <script src="script.js"></script>
+    <script src="script.js?v=analytics1"></script>
+
+    <script defer src="analytics.js?v=1"></script>
 
 </body>
 

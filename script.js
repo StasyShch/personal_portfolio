@@ -77,6 +77,7 @@ function createFilters() {
         button.type = "button";
         button.textContent = tool;
         button.dataset.tool = tool;
+        button.dataset.analyticsEvent = "filter_" + tool.toLowerCase().replace(/[^a-z0-9]+/g, "_");
 
         button.setAttribute("aria-pressed", "false");
 
@@ -186,6 +187,7 @@ function createProjectCard(project) {
 
     imageLink.href = projectUrl;
     imageLink.className = "project-image-link";
+    imageLink.dataset.analyticsEvent = "view_project_" + project.id;
 
     const image = document.createElement("img");
 
@@ -231,6 +233,7 @@ function createProjectCard(project) {
     link.href = projectUrl;
     link.textContent = "View project →";
     link.className = "case-study-link";
+    link.dataset.analyticsEvent = "view_project_" + project.id;
 
 
     // ---------------------------------
